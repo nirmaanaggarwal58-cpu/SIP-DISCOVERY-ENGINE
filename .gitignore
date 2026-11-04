@@ -1,0 +1,17 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.env
+.cache/
+outputs/logs/
+outputs/run_log.json
+
+# Raw data is public but large / re-fetchable; keep the folders, not the dumps.
+data/raw/*
+data/clean/*
+data/labeled/*
+!data/**/.gitkeep
+
+# The app serves from this one derived file; commit it so Streamlit Cloud
+# can boot without re-running the pipeline.
+!data/labeled/extracted.jsonl

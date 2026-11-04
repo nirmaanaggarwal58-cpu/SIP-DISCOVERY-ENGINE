@@ -1,0 +1,29 @@
+{
+  "annotator": "assistant (LLM acting as human proxy, labelled blind before scoring)",
+  "n_scored": 48,
+  "event": {
+    "accuracy": 0.604,
+    "kappa": 0.471
+  },
+  "drop_vs_keep": {
+    "n": 18,
+    "precision": 0.917,
+    "recall": 1.0,
+    "f1": 0.957
+  },
+  "barrier_tags_micro": {
+    "precision": 0.778,
+    "recall": 0.4,
+    "f1": 0.528
+  },
+  "product_friction": {
+    "accuracy": 0.896,
+    "kappa": 0.772
+  },
+  "quote_verbatim": {
+    "with_quote": 20,
+    "verbatim": 20,
+    "rate": 1.0
+  },
+  "disagreements": 23
+}

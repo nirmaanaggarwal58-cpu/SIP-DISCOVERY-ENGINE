@@ -1,0 +1,145 @@
+{
+  "Why do first-time investors stop their SIP?": {
+    "answer": "First-time investors often stop their SIPs within the first 12 months due to two primary patterns of friction. First, technical failures in the app—specifically regarding bank linking, KYC verification, and autopay mandates—frequently cause setup failures or repeated cancellations. Second, users experience significant anxiety due to opaque unit allocation processes. When money is debited from their accounts but units are not immediately reflected, the lack of transparency regarding settlement timelines leads to a loss of trust. Additionally, some users pause or stop investments due to cashflow mismatches or fear of market volatility.",
+    "evidence": [
+      {
+        "id": "2b498ece52c61cf0",
+        "quote": "bhai maine same procedure mai sip star Kiya tha but 5 bar sip cancel huwa",
+        "reason": "the SIP was cancelled five times despite following the procedure",
+        "event": "stopped",
+        "tags": [
+          "kyc_mandate_autopay",
+          "other"
+        ],
+        "source": "youtube",
+        "product": "Groww",
+        "journey_stage": "month_0_3",
+        "author_type": "first_time_investor"
+      },
+      {
+        "id": "178b8c606b534615",
+        "quote": "My unit allocation is still pending even after 1 week",
+        "reason": "Units were not allocated after one week of waiting.",
+        "event": "setup_failed",
+        "tags": [
+          "units_pending_money_debited",
+          "support_slow"
+        ],
+        "source": "playstore",
+        "product": "Groww",
+        "journey_stage": "month_0_3",
+        "author_type": "first_time_investor"
+      },
+      {
+        "id": "0e9a1cd2d9ed30a7",
+        "quote": "it was debited from my account but it failed saying kyc is not valid and there's no option for rekyc",
+        "reason": "money was debited but the investment failed due to KYC issues and no re-KYC option",
+        "event": "stopped",
+        "tags": [
+          "units_pending_money_debited",
+          "kyc_mandate_autopay"
+        ],
+        "source": "playstore",
+        "product": "INDmoney",
+        "journey_stage": "month_0_3",
+        "author_type": "first_time_investor"
+      }
+    ],
+    "ok": true,
+    "confidence": "high"
+  },
+  "What do investors do outside the app when confused?": {
+    "answer": "When investors feel confused or uncertain about their SIPs, they often turn to public forums and YouTube comment sections to seek clarity. They frequently ask questions regarding the flexibility of their investments, such as whether they can stop or withdraw their funds early, or how to manage their SIPs once set up. Additionally, investors express concerns about market volatility and compare the perceived safety of traditional bank deposits against the risks of mutual funds. Some users also seek guidance on fund selection or the appropriate duration for their investment horizon.",
+    "evidence": [
+      {
+        "id": "086c4005b13ce67d",
+        "quote": "Can i stop within a few months?",
+        "reason": "the user is asking if they can stop their SIP early.",
+        "event": "considering",
+        "tags": [
+          "knowledge_gap"
+        ],
+        "source": "youtube",
+        "product": "Groww",
+        "journey_stage": "month_0_3",
+        "author_type": "first_time_investor"
+      },
+      {
+        "id": "470a22b90a95c22e",
+        "quote": "Is se acha bank mein har month paise jma krvao and interest khao koi loss nhi",
+        "reason": "The user prefers bank deposits over SIPs to avoid market risk.",
+        "event": "considering",
+        "tags": [
+          "market_fall_fear",
+          "value_doubt_sip_worth"
+        ],
+        "source": "youtube",
+        "product": "Groww",
+        "journey_stage": "unclear",
+        "author_type": "first_time_investor"
+      },
+      {
+        "id": "16de75c5e972042b",
+        "quote": "Can i withdraw money from mutual funds midway?",
+        "reason": "The user is concerned about liquidity and withdrawal flexibility.",
+        "event": "considering",
+        "tags": [
+          "goal_horizon_doubt"
+        ],
+        "source": "youtube",
+        "product": "Groww",
+        "journey_stage": "unclear",
+        "author_type": "unclear"
+      }
+    ],
+    "ok": true,
+    "confidence": "high"
+  },
+  "How does Groww compare to Zerodha Coin on friction?": {
+    "answer": "Both Groww and Zerodha Coin experience significant friction related to SIP setup and tracking, though the nature of the complaints differs. Groww users frequently report issues with unit allocation delays and technical bugs in the app interface, such as investments failing to reflect or incorrect debit amounts. Zerodha Coin users report high levels of friction regarding the settlement process, specifically noting that the time taken for orders to process leads to locked funds and anxiety. While both platforms face challenges with mandate registration and bank linking, Groww's feedback highlights more frequent concerns regarding the visibility of holdings and app-side tracking errors.",
+    "evidence": [
+      {
+        "id": "178b8c606b534615",
+        "quote": "My unit allocation is still pending even after 1 week",
+        "reason": "Units were not allocated after one week of waiting.",
+        "event": "setup_failed",
+        "tags": [
+          "units_pending_money_debited",
+          "support_slow"
+        ],
+        "source": "playstore",
+        "product": "Groww",
+        "journey_stage": "month_0_3",
+        "author_type": "first_time_investor"
+      },
+      {
+        "id": "04bb29966706bbfb",
+        "quote": "15 March Friday k din purchase Kiya tha or abhi tak progress mai hai",
+        "reason": "the investment is stuck in progress status for several days",
+        "event": "setup_failed",
+        "tags": [
+          "units_pending_money_debited"
+        ],
+        "source": "youtube",
+        "product": "Groww",
+        "journey_stage": "month_0_3",
+        "author_type": "first_time_investor"
+      },
+      {
+        "id": "0abeacdbf006b5c2",
+        "quote": "My last lumpsum investment was visible other day but disappear on next day.",
+        "reason": "investments intermittently disappear from the user interface",
+        "event": "considering",
+        "tags": [
+          "app_friction_bug"
+        ],
+        "source": "appstore",
+        "product": "Zerodha Coin",
+        "journey_stage": "month_0_3",
+        "author_type": "first_time_investor"
+      }
+    ],
+    "ok": true,
+    "confidence": "high"
+  }
+}

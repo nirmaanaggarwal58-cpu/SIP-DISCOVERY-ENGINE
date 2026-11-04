@@ -1,0 +1,391 @@
+[
+ {
+  "id": "40c7c7f3a0b9e314",
+  "text": "I am not getting option to pay next installment of SIP is this glitch or app is dead? it was working fine earlier. I missed my payment this month becoz of this. Hopefully this has alternative not sure what is the issue",
+  "gold": {
+   "event": "setup_failed",
+   "barrier_tags": [
+    "app_friction_bug",
+    "kyc_mandate_autopay"
+   ],
+   "product_friction": true
+  },
+  "model": {
+   "event": "paused",
+   "barrier_tags": [
+    "app_friction_bug"
+   ],
+   "product_friction": true
+  }
+ },
+ {
+  "id": "2e6b6cdc209d3528",
+  "text": "nowadays they are doing cheating with their customers, I had mutual fund account in groww for many years which is free ,now they are forcing me to open their stock account too so they charged me account opening charges and later on annual maintenance charges. I don't want to do t",
+  "gold": {
+   "event": "continued",
+   "barrier_tags": [
+    "app_friction_bug"
+   ],
+   "product_friction": true
+  },
+  "model": {
+   "event": "paused",
+   "barrier_tags": [
+    "app_friction_bug"
+   ],
+   "product_friction": true
+  }
+ },
+ {
+  "id": "509d9e2b0006a234",
+  "text": "Ecs is not working,I have to pay monthly for sip.improve ur service.",
+  "gold": {
+   "event": "setup_failed",
+   "barrier_tags": [
+    "kyc_mandate_autopay"
+   ],
+   "product_friction": true
+  },
+  "model": {
+   "event": "paused",
+   "barrier_tags": [
+    "kyc_mandate_autopay"
+   ],
+   "product_friction": true
+  }
+ },
+ {
+  "id": "db1ecd2c8ced9507",
+  "text": "Fraud Company hai., Bina Matlab Paisa deduct kiya mera., Agar aap log Apna paisa Dubana chahte ho toh Signin karo, Real Review daal raha hu.",
+  "gold": {
+   "event": "not_applicable",
+   "barrier_tags": [],
+   "product_friction": false
+  },
+  "model": {
+   "event": "stopped",
+   "barrier_tags": [
+    "other"
+   ],
+   "product_friction": false
+  }
+ },
+ {
+  "id": "c7a252f5465c0d93",
+  "text": "Hello Sir, Can you guide how to start SIP from bank account directly? when i log in to my page of bank it shows invest in SIP. Can i do it in my bank page itself?",
+  "gold": {
+   "event": "considering",
+   "barrier_tags": [
+    "knowledge_gap"
+   ],
+   "product_friction": false
+  },
+  "model": {
+   "event": "not_applicable",
+   "barrier_tags": [],
+   "product_friction": false
+  }
+ },
+ {
+  "id": "c6b81f9309a04390",
+  "text": "Invest karne ke liye kaun si company chune",
+  "gold": {
+   "event": "considering",
+   "barrier_tags": [
+    "fund_choice_confusion"
+   ],
+   "product_friction": false
+  },
+  "model": {
+   "event": "not_applicable",
+   "barrier_tags": [],
+   "product_friction": false
+  }
+ },
+ {
+  "id": "d5030689043b4eec",
+  "text": "The tool is good only for tracking But major concern is that transactions on this platform are unreliable due to their payment gateway issues and money may get locked for a week or so before it gets reversed. Not that safe for transactions. Also for redeeming it takes at least 5-",
+  "gold": {
+   "event": "continued",
+   "barrier_tags": [
+    "units_pending_money_debited",
+    "withdrawal_not_credited"
+   ],
+   "product_friction": true
+  },
+  "model": {
+   "event": "not_applicable",
+   "barrier_tags": [],
+   "product_friction": false
+  }
+ },
+ {
+  "id": "81041742f4c99d1e",
+  "text": "unable to track my external fund it was important to track my SIP PLEASE update the app and give a solution please",
+  "gold": {
+   "event": "continued",
+   "barrier_tags": [
+    "external_holdings_tracking"
+   ],
+   "product_friction": true
+  },
+  "model": {
+   "event": "not_applicable",
+   "barrier_tags": [],
+   "product_friction": false
+  }
+ },
+ {
+  "id": "727db1d20ec1d741",
+  "text": "Agar hum monthly ammont ko badhana chahe to badha sakte hai",
+  "gold": {
+   "event": "considering",
+   "barrier_tags": [
+    "knowledge_gap"
+   ],
+   "product_friction": false
+  },
+  "model": {
+   "event": "not_applicable",
+   "barrier_tags": [],
+   "product_friction": false
+  }
+ },
+ {
+  "id": "ab99e49c94b3701c",
+  "text": "Sir kya isme hm step up kr skte he pls reply sir",
+  "gold": {
+   "event": "considering",
+   "barrier_tags": [
+    "knowledge_gap"
+   ],
+   "product_friction": false
+  },
+  "model": {
+   "event": "not_applicable",
+   "barrier_tags": [],
+   "product_friction": false
+  }
+ },
+ {
+  "id": "12cdbe057cc12adf",
+  "text": "I would recommend the team to hire manual testers to test the app properly. All orders - mutual fund - onResume and navigating back creates duplicate entries which looks weired how these basic functionalities go to production without testing. Another weird thing is, I exited a mu",
+  "gold": {
+   "event": "continued",
+   "barrier_tags": [
+    "app_friction_bug",
+    "external_holdings_tracking"
+   ],
+   "product_friction": true
+  },
+  "model": {
+   "event": "not_applicable",
+   "barrier_tags": [],
+   "product_friction": false
+  }
+ },
+ {
+  "id": "3ab98a0c9666e566",
+  "text": "Sir sip account se auto debit hoga na",
+  "gold": {
+   "event": "considering",
+   "barrier_tags": [
+    "knowledge_gap"
+   ],
+   "product_friction": false
+  },
+  "model": {
+   "event": "not_applicable",
+   "barrier_tags": [],
+   "product_friction": false
+  }
+ },
+ {
+  "id": "67c2bf28baf9fd90",
+  "text": "Very hard to use for new user like me It is not easy like groww app Make it simplified",
+  "gold": {
+   "event": "continued",
+   "barrier_tags": [
+    "app_friction_bug"
+   ],
+   "product_friction": true
+  },
+  "model": {
+   "event": "not_applicable",
+   "barrier_tags": [],
+   "product_friction": false
+  }
+ },
+ {
+  "id": "5088d7cac61a91c3",
+  "text": "i agree with u ...but i have other perspectives if i reduce the SIP frequency from monthly to weekly or by weekly will it be better approach?",
+  "gold": {
+   "event": "considering",
+   "barrier_tags": [
+    "knowledge_gap"
+   ],
+   "product_friction": false
+  },
+  "model": {
+   "event": "not_applicable",
+   "barrier_tags": [],
+   "product_friction": false
+  }
+ },
+ {
+  "id": "53bd7edcefd1c707",
+  "text": "I am unable to add money into my wallet from the bank. Getting an error saying the amount should be greater than one. I logged a ticket 2 weeks ago with a screenshot and no response yet. Such a delay, I am feeling like opening another demat account with another provider.",
+  "gold": {
+   "event": "setup_failed",
+   "barrier_tags": [
+    "app_friction_bug",
+    "support_slow"
+   ],
+   "product_friction": true
+  },
+  "model": {
+   "event": "setup_failed",
+   "barrier_tags": [
+    "bank_linking_failure",
+    "support_slow"
+   ],
+   "product_friction": true
+  }
+ },
+ {
+  "id": "8e803a3488a344aa",
+  "text": "added USD 216 (21k rupees), 8 days ago and it was never added to my account. Every day they give the same response stating that they are checking with their partner bank, no timelines, no commitment to resolve this.",
+  "gold": {
+   "event": "setup_failed",
+   "barrier_tags": [
+    "support_slow",
+    "units_pending_money_debited"
+   ],
+   "product_friction": true
+  },
+  "model": {
+   "event": "setup_failed",
+   "barrier_tags": [
+    "units_pending_money_debited"
+   ],
+   "product_friction": true
+  }
+ },
+ {
+  "id": "2fc1a818b57585cc",
+  "text": "App is not working fine........even I am facing difficulty to signing up...........",
+  "gold": {
+   "event": "setup_failed",
+   "barrier_tags": [
+    "app_friction_bug"
+   ],
+   "product_friction": true
+  },
+  "model": {
+   "event": "setup_failed",
+   "barrier_tags": [
+    "other"
+   ],
+   "product_friction": true
+  }
+ },
+ {
+  "id": "041f3a03a532d338",
+  "text": "very bad experience 😡, i complete every step for login & every thing is going good but Last step what kind of esign process I'm trying to complete it but my screen stuck on same frame 😤😤",
+  "gold": {
+   "event": "setup_failed",
+   "barrier_tags": [
+    "app_friction_bug",
+    "kyc_mandate_autopay"
+   ],
+   "product_friction": true
+  },
+  "model": {
+   "event": "setup_failed",
+   "barrier_tags": [
+    "app_friction_bug"
+   ],
+   "product_friction": true
+  }
+ },
+ {
+  "id": "9f0e987ac0cf642f",
+  "text": "Application is good .initially difficulties for opening account but after that it's smoothly work.",
+  "gold": {
+   "event": "continued",
+   "barrier_tags": [
+    "app_friction_bug"
+   ],
+   "product_friction": true
+  },
+  "model": {
+   "event": "started",
+   "barrier_tags": [
+    "other"
+   ],
+   "product_friction": true
+  }
+ },
+ {
+  "id": "87632f63b001e60b",
+  "text": "Just continue your SIPs. 👈🏼 The bulk investment spoken about in this video needs time for learning, planning, understanding and execution. And requires bulk capital as well. Do not get influenced, by this video, to make Alfa. You don't need to. Mutual Fund SIPs are to beat return",
+  "gold": {
+   "event": "not_applicable",
+   "barrier_tags": [],
+   "product_friction": false
+  },
+  "model": {
+   "event": "continued",
+   "barrier_tags": [],
+   "product_friction": false
+  }
+ },
+ {
+  "id": "734de3c1a84066c3",
+  "text": "Avi 100 dal geya phar uske bd thora jada dalna hoo toh .wo v ho jayega ?",
+  "gold": {
+   "event": "considering",
+   "barrier_tags": [
+    "knowledge_gap"
+   ],
+   "product_friction": false
+  },
+  "model": {
+   "event": "not_applicable",
+   "barrier_tags": [],
+   "product_friction": false
+  }
+ },
+ {
+  "id": "8811aa43317f8067",
+  "text": "Display mutual fund information is too late after buying. not getting all information details of mutual fund.",
+  "gold": {
+   "event": "continued",
+   "barrier_tags": [
+    "units_pending_money_debited"
+   ],
+   "product_friction": true
+  },
+  "model": {
+   "event": "not_applicable",
+   "barrier_tags": [],
+   "product_friction": false
+  }
+ },
+ {
+  "id": "ba6bdf82715571ab",
+  "text": "Why Indian clearning corporation deducted 100 rupees from my account I have buyed mutual funds is it because of it?",
+  "gold": {
+   "event": "started",
+   "barrier_tags": [
+    "knowledge_gap"
+   ],
+   "product_friction": false
+  },
+  "model": {
+   "event": "not_applicable",
+   "barrier_tags": [],
+   "product_friction": false
+  }
+ }
+]

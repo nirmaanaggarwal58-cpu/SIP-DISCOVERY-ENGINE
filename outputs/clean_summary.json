@@ -1,0 +1,50 @@
+{
+  "funnel": {
+    "raw": 18455,
+    "deduped": 18070,
+    "filtered": 8991,
+    "relevant": 2669
+  },
+  "dropped": {
+    "exact_duplicate": 342,
+    "near_duplicate": 43,
+    "too_few_words": 5330,
+    "spam": 28,
+    "out_of_range": 3696,
+    "non_latin_only": 25
+  },
+  "rows_in_by_source": {
+    "appstore": 1230,
+    "forums": 20,
+    "playstore": 10699,
+    "youtube": 6506
+  },
+  "rows_out_by_source": {
+    "appstore": 170,
+    "forums": 3,
+    "playstore": 1026,
+    "youtube": 1470
+  },
+  "journey_stage": {
+    "unclear": 1406,
+    "pre_start": 863,
+    "month_0_3": 174,
+    "12_plus": 177,
+    "month_3_12": 49
+  },
+  "author_type": {
+    "unclear": 1352,
+    "first_time_investor": 914,
+    "experienced": 393,
+    "advisor_influencer": 10
+  },
+  "language": {
+    "en": 1950,
+    "hinglish": 717,
+    "other": 2
+  },
+  "llm_provider": "gemini",
+  "llm_model": "gemini-3.5-flash-lite",
+  "batch_size": 20,
+  "limit": null
+}

@@ -1,0 +1,563 @@
+{
+  "stats": {
+    "rows_total": 2669,
+    "applicable": 1106,
+    "not_applicable": 1563,
+    "event_counts": {
+      "paused": 22,
+      "stopped": 182,
+      "not_applicable": 1563,
+      "setup_failed": 279,
+      "started": 45,
+      "continued": 172,
+      "considering": 406
+    },
+    "stop_event_counts": {
+      "paused": 22,
+      "stopped": 182,
+      "setup_failed": 279
+    },
+    "stop_total": 483,
+    "barrier_counts_stop": {
+      "kyc_mandate_autopay": 169,
+      "app_friction_bug": 168,
+      "support_slow": 63,
+      "units_pending_money_debited": 53,
+      "bank_linking_failure": 47,
+      "other": 38,
+      "withdrawal_not_credited": 23,
+      "value_doubt_sip_worth": 12,
+      "market_fall_fear": 10,
+      "external_holdings_tracking": 5,
+      "cashflow_mismatch": 5,
+      "negative_returns_fear": 3,
+      "fund_choice_confusion": 2
+    },
+    "barrier_counts_strict": {
+      "units_pending_money_debited": 15,
+      "kyc_mandate_autopay": 15,
+      "app_friction_bug": 10,
+      "other": 8,
+      "knowledge_gap": 8,
+      "negative_returns_fear": 7,
+      "external_holdings_tracking": 4,
+      "cashflow_mismatch": 4,
+      "withdrawal_not_credited": 3,
+      "support_slow": 2,
+      "market_fall_fear": 2,
+      "fund_choice_confusion": 1,
+      "goal_horizon_doubt": 1,
+      "value_doubt_sip_worth": 1
+    },
+    "strict_total": 163,
+    "strict_events": {
+      "started": 34,
+      "continued": 19,
+      "considering": 23,
+      "not_applicable": 56,
+      "stopped": 19,
+      "setup_failed": 11,
+      "paused": 1
+    },
+    "strict_product_friction": 37,
+    "product_friction_by_product": {
+      "Groww": {
+        "applicable": 689,
+        "friction": 164,
+        "share": 23.8
+      },
+      "INDmoney": {
+        "applicable": 192,
+        "friction": 160,
+        "share": 83.3
+      },
+      "Zerodha Coin": {
+        "applicable": 225,
+        "friction": 189,
+        "share": 84.0
+      }
+    },
+    "friction_by_source": {
+      "appstore": {
+        "applicable": 74,
+        "friction": 56,
+        "share": 75.7
+      },
+      "forums": {
+        "applicable": 3,
+        "friction": 0,
+        "share": 0.0
+      },
+      "playstore": {
+        "applicable": 478,
+        "friction": 396,
+        "share": 82.8
+      },
+      "youtube": {
+        "applicable": 551,
+        "friction": 61,
+        "share": 11.1
+      }
+    },
+    "event_by_stage": {
+      "unclear": {
+        "paused": 16,
+        "stopped": 119,
+        "not_applicable": 1022,
+        "continued": 98,
+        "considering": 104,
+        "setup_failed": 44,
+        "started": 3
+      },
+      "pre_start": {
+        "setup_failed": 218,
+        "stopped": 8,
+        "considering": 267,
+        "not_applicable": 366,
+        "started": 4
+      },
+      "month_0_3": {
+        "started": 35,
+        "continued": 20,
+        "considering": 21,
+        "not_applicable": 58,
+        "stopped": 25,
+        "setup_failed": 13,
+        "paused": 2
+      },
+      "12_plus": {
+        "setup_failed": 3,
+        "not_applicable": 92,
+        "stopped": 21,
+        "continued": 44,
+        "paused": 3,
+        "considering": 11,
+        "started": 3
+      },
+      "month_3_12": {
+        "not_applicable": 25,
+        "stopped": 9,
+        "setup_failed": 1,
+        "paused": 1,
+        "continued": 10,
+        "considering": 3
+      }
+    },
+    "stop_by_source": {
+      "appstore": 45,
+      "playstore": 377,
+      "youtube": 61
+    },
+    "quotes_verbatim": 99.5
+  },
+  "themes": {
+    "headline": "First-time mutual fund investors frequently abandon SIPs due to technical friction in autopay mandates and opaque unit allocation processes during the first 12 months.",
+    "themes": [
+      {
+        "id": "T1",
+        "title": "Autopay and KYC Friction",
+        "barriers": [
+          "kyc_mandate_autopay",
+          "bank_linking_failure"
+        ],
+        "summary": "Investors face significant hurdles when setting up or maintaining autopay mandates, leading to repeated SIP cancellations. Technical failures during bank linking and KYC verification prevent successful order execution. These barriers often cause users to stop their investment journey before or shortly after their first SIP.",
+        "who_it_hits": "New users attempting to automate their first investment.",
+        "tension": "The desire for automated, hands-off investing is blocked by manual, error-prone verification processes.",
+        "implication": "Streamlining the mandate registration flow and providing clearer error messaging for KYC failures could reduce early-stage drop-offs.",
+        "quote_ids": [
+          "3a27e910958654af",
+          "cf409eeb73b176b7",
+          "2b498ece52c61cf0"
+        ]
+      },
+      {
+        "id": "T2",
+        "title": "Opaque Unit Allocation and Tracking",
+        "barriers": [
+          "units_pending_money_debited",
+          "external_holdings_tracking"
+        ],
+        "summary": "Users express anxiety when money is debited from their bank accounts but units are not immediately reflected in the app. The lack of transparency regarding processing times and holding details leads to a loss of trust. This uncertainty is a primary driver for users to stop their SIPs within the first 3 months.",
+        "who_it_hits": "Investors in their first 90 days who are sensitive to liquidity and confirmation.",
+        "tension": "The expectation of real-time digital feedback clashes with the T+n settlement reality of mutual funds.",
+        "implication": "Improving the visibility of the 'in-progress' status and providing clear timelines for unit allocation could mitigate user anxiety.",
+        "quote_ids": [
+          "178b8c606b534615",
+          "8317013655ba15eb",
+          "927349ed7eaa0a0a"
+        ]
+      }
+    ],
+    "what_would_change_mind": [
+      "Does the lack of clarity on unit allocation stem from a lack of financial literacy or a genuine failure in app communication?",
+      "Would proactive notifications regarding settlement timelines reduce the 'stopped' event count?"
+    ],
+    "methodology_caveats": [
+      "The data is heavily skewed toward users who experienced negative outcomes (self-reported complaints), which may not represent the silent majority of successful investors.",
+      "The sample size of 2,669 items is limited to public feedback, potentially missing private support tickets or internal churn data.",
+      "Evidence for the 'month_3_12' stage is thin, making it difficult to draw definitive conclusions about long-term retention drivers compared to the 'month_0_3' stage."
+    ]
+  },
+  "quotes_sample": [
+    {
+      "id": "86fccb843d854a01",
+      "barrier": "fund_choice_confusion",
+      "text": "Please tell me in which plan should I sip for 3 years?",
+      "event": "considering",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_3_12"
+    },
+    {
+      "id": "748a76a23cd47c28",
+      "barrier": "fund_choice_confusion",
+      "text": "Biggest problem is from where to start SIP BANK ACCOUNT OR GROWW APP",
+      "event": "considering",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "pre_start"
+    },
+    {
+      "id": "be396ad331fc419d",
+      "barrier": "fund_choice_confusion",
+      "text": "Bhai mere Kisi bhi fund per direct growth nahin likha hua hai",
+      "event": "considering",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "pre_start"
+    },
+    {
+      "id": "5efd782fef2a80cc",
+      "barrier": "fund_choice_confusion",
+      "text": "Bhai mera direct show nahi ho rha",
+      "event": "considering",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "pre_start"
+    },
+    {
+      "id": "a260706e5a3bffb7",
+      "barrier": "market_fall_fear",
+      "text": "Bakwas hai medum har mahine kon bharega itna shers me risk bi to hai market kaafi.",
+      "event": "stopped",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "ee28a460683d5bc5",
+      "barrier": "market_fall_fear",
+      "text": "Now regretting why opened account in zeerodha it's better go for Groww or ET money",
+      "event": "stopped",
+      "product": "Zerodha Coin",
+      "source": "playstore",
+      "journey_stage": "month_3_12"
+    },
+    {
+      "id": "0896317ed23c688c",
+      "barrier": "market_fall_fear",
+      "text": "15 years to chhodiye 15 months bhi continuity mushkil hoti h",
+      "event": "considering",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_3_12"
+    },
+    {
+      "id": "b4696155453b0745",
+      "barrier": "market_fall_fear",
+      "text": "today also your aap not giving the actual investment as well as not allowing me to put money for my SIP.",
+      "event": "stopped",
+      "product": "Zerodha Coin",
+      "source": "playstore",
+      "journey_stage": "unclear"
+    },
+    {
+      "id": "df5c8244a1d80b78",
+      "barrier": "goal_horizon_doubt",
+      "text": "Sir main phone pe main sip 100rs month kiya h but 5yers ka",
+      "event": "started",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "1b4202a63a761ccd",
+      "barrier": "goal_horizon_doubt",
+      "text": "3 saal k liye 5 saal k liye wo kaha pe select karna h ki kitne time period k liye ham ye sip kar rhe h",
+      "event": "considering",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "pre_start"
+    },
+    {
+      "id": "3c84daa7332e5e85",
+      "barrier": "goal_horizon_doubt",
+      "text": "Sir us me 3 year hi bata Raha hai or mujhe 25sal tak karna hai",
+      "event": "considering",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "pre_start"
+    },
+    {
+      "id": "6242a2e19db08aa8",
+      "barrier": "goal_horizon_doubt",
+      "text": "Groww me 5 saal se jada ke liye bhi sip kr skte hai kya kyuki wha 5 saal tk ka hi option aa rha",
+      "event": "considering",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "pre_start"
+    },
+    {
+      "id": "e43f7cb2e9abcaa3",
+      "barrier": "other",
+      "text": "I don't know where my money is, whether I have got any index ETFs, and God knows how many approvals I have given.",
+      "event": "stopped",
+      "product": "INDmoney",
+      "source": "playstore",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "2b498ece52c61cf0",
+      "barrier": "other",
+      "text": "bhai maine same procedure mai sip star Kiya tha but 5 bar sip cancel huwa",
+      "event": "stopped",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "55b1bb643446533f",
+      "barrier": "other",
+      "text": "Sir meri request cancel ho gai hai",
+      "event": "stopped",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "9f3257ef66f0fa4d",
+      "barrier": "other",
+      "text": "Main kisi bhe mf mein sip invest kar reha hu tho blocked bata reha hai",
+      "event": "setup_failed",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "25b715be5d1f03d3",
+      "barrier": "external_holdings_tracking",
+      "text": "this app don't show how much units I holds and what is Avg nav for my invested amount",
+      "event": "continued",
+      "product": "INDmoney",
+      "source": "playstore",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "816d13dbb7e40741",
+      "barrier": "external_holdings_tracking",
+      "text": "the investment doesn’t reflect in Groww app even till date",
+      "event": "continued",
+      "product": "Groww",
+      "source": "appstore",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "ce69fe5f7cffbefd",
+      "barrier": "external_holdings_tracking",
+      "text": "Sir hum apne sip amounts kaha dekh skte hain application pe",
+      "event": "continued",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "927349ed7eaa0a0a",
+      "barrier": "external_holdings_tracking",
+      "text": "Maine sip start to Kari hai... But kab Tak paise bharne hai ye to kahi show nahi kar raha",
+      "event": "continued",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "02dc08e4689aee48",
+      "barrier": "withdrawal_not_credited",
+      "text": "Withdrawal money never credited.",
+      "event": "stopped",
+      "product": "Groww",
+      "source": "playstore",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "7d917069fe10903a",
+      "barrier": "withdrawal_not_credited",
+      "text": "bhai mene invest karke withdraw kiya aur app pe withdraw successful dikha rha he par bank pe paise nhi aa rhe",
+      "event": "stopped",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "37ce55bcc4887f30",
+      "barrier": "withdrawal_not_credited",
+      "text": "ek ko. Cancel kr diya to uska return paisa kab aayega",
+      "event": "stopped",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "07c7d466c0a919e4",
+      "barrier": "withdrawal_not_credited",
+      "text": "DIDN'T EVEN GIVE ME MY REFUND AFTER I CANCELLED AN ORDER",
+      "event": "stopped",
+      "product": "Zerodha Coin",
+      "source": "playstore",
+      "journey_stage": "month_3_12"
+    },
+    {
+      "id": "d2fb052af0190c43",
+      "barrier": "negative_returns_fear",
+      "text": "then i mind to deleted my account from this app.",
+      "event": "stopped",
+      "product": "Groww",
+      "source": "playstore",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "6cbad22982d0f21a",
+      "barrier": "negative_returns_fear",
+      "text": "my invested funds are daily going in negative. I can't under what to do.",
+      "event": "considering",
+      "product": "Zerodha Coin",
+      "source": "playstore",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "5cbd54f7673c83f7",
+      "barrier": "negative_returns_fear",
+      "text": "I don’t know if I should sell everything",
+      "event": "considering",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "91a894b4a86291bd",
+      "barrier": "negative_returns_fear",
+      "text": "Ma’am jo paise monthly 1000 cut hogye vo save h ya nhi ya usmai bhi market ke according minus hoga ?",
+      "event": "considering",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "178b8c606b534615",
+      "barrier": "units_pending_money_debited",
+      "text": "My unit allocation is still pending even after 1 week",
+      "event": "setup_failed",
+      "product": "Groww",
+      "source": "playstore",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "8317013655ba15eb",
+      "barrier": "units_pending_money_debited",
+      "text": "They take about 5 to 7 days for each order to process! Till this time your money gets locked.",
+      "event": "stopped",
+      "product": "Zerodha Coin",
+      "source": "playstore",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "d54f9f62e1d1f5b1",
+      "barrier": "units_pending_money_debited",
+      "text": "My SIPs scheduled for 1st March, are still not alloted, it's been 4 days",
+      "event": "stopped",
+      "product": "Zerodha Coin",
+      "source": "playstore",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "0e9a1cd2d9ed30a7",
+      "barrier": "units_pending_money_debited",
+      "text": "it was debited from my account but it failed saying kyc is not valid and there's no option for rekyc",
+      "event": "stopped",
+      "product": "INDmoney",
+      "source": "playstore",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "196250545e5c82f4",
+      "barrier": "knowledge_gap",
+      "text": "Finally I start to invest mutual fund with Groww direct fund",
+      "event": "started",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "c3f20a1e7d04fa88",
+      "barrier": "knowledge_gap",
+      "text": "Mam many 25 sip kohla hay our subh me 1000/2000/3000ashe dal rahu lakin muzay samj nahi aa rahi kay kary",
+      "event": "continued",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "086c4005b13ce67d",
+      "barrier": "knowledge_gap",
+      "text": "Can i stop within a few months?",
+      "event": "considering",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "28ccd6c35b8d4331",
+      "barrier": "knowledge_gap",
+      "text": "2 month bad rok skte h kya sip",
+      "event": "considering",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "5daf3c1a5e38e569",
+      "barrier": "cashflow_mismatch",
+      "text": "2 time meda sip miss ho geya madam 😢😢😢 peisa nahi tha",
+      "event": "paused",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "f6268bd8389504a4",
+      "barrier": "cashflow_mismatch",
+      "text": "I did SIP and I missed it due to insufficient balance. So can I restart SIP",
+      "event": "stopped",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "a260706e5a3bffb7",
+      "barrier": "cashflow_mismatch",
+      "text": "Bakwas hai medum har mahine kon bharega itna shers me risk bi to hai market kaafi.",
+      "event": "stopped",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "d1ad3d01b491723d",
+      "barrier": "cashflow_mismatch",
+      "text": "kisi emergency ke wjh se mai nhi continue krr paa rha",
+      "event": "considering",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_3_12"
+    }
+  ]
+}

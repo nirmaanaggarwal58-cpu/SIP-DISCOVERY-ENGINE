@@ -1,0 +1,25 @@
+{
+  "annotator": "user (project owner), labelled blind 2026-11-05, n=20",
+  "labels": {
+    "40c7c7f3a0b9e314": {"event": "setup_failed", "barrier_tags": ["app_friction_bug"], "product_friction": true},
+    "2e6b6cdc209d3528": {"event": "not_applicable", "barrier_tags": ["app_friction_bug"], "product_friction": true},
+    "509d9e2b0006a234": {"event": "setup_failed", "barrier_tags": ["kyc_mandate_autopay"], "product_friction": true},
+    "7d917069fe10903a": {"event": "stopped", "barrier_tags": ["withdrawal_not_credited"], "product_friction": true},
+    "3f71fd384c88ae3b": {"event": "not_applicable", "barrier_tags": ["app_friction_bug"], "product_friction": true},
+    "db1ecd2c8ced9507": {"event": "not_applicable", "barrier_tags": ["cashflow_mismatch"], "product_friction": true},
+    "fd157f9ce39c805f": {"event": "not_applicable", "barrier_tags": [], "product_friction": false},
+    "47e1884247d0c6ca": {"event": "setup_failed", "barrier_tags": ["app_friction_bug"], "product_friction": true},
+    "c7a252f5465c0d93": {"event": "considering", "barrier_tags": ["knowledge_gap"], "product_friction": false},
+    "bd5f77723439cee2": {"event": "not_applicable", "barrier_tags": [], "product_friction": false},
+    "4f12a721d0422aba": {"event": "not_applicable", "barrier_tags": [], "product_friction": false},
+    "c6b81f9309a04390": {"event": "considering", "barrier_tags": ["goal_horizon_doubt"], "product_friction": false},
+    "01a6ab11501ff731": {"event": "not_applicable", "barrier_tags": ["app_friction_bug"], "product_friction": true},
+    "d5030689043b4eec": {"event": "not_applicable", "barrier_tags": ["app_friction_bug", "withdrawal_not_credited"], "product_friction": true},
+    "81041742f4c99d1e": {"event": "continued", "barrier_tags": ["external_holdings_tracking"], "product_friction": true},
+    "727db1d20ec1d741": {"event": "not_applicable", "barrier_tags": ["knowledge_gap"], "product_friction": false},
+    "ab99e49c94b3701c": {"event": "considering", "barrier_tags": ["knowledge_gap"], "product_friction": false},
+    "8fc74a8c77cd835a": {"event": "not_applicable", "barrier_tags": [], "product_friction": false},
+    "d97cb091c2569433": {"event": "not_applicable", "barrier_tags": [], "product_friction": false},
+    "12cdbe057cc12adf": {"event": "continued", "barrier_tags": ["app_friction_bug", "external_holdings_tracking"], "product_friction": true}
+  }
+}
