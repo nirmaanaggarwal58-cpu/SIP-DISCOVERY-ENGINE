@@ -200,6 +200,195 @@
   },
   "quotes_sample": [
     {
+      "id": "927349ed7eaa0a0a",
+      "barrier": "external_holdings_tracking",
+      "text": "Maine sip start to Kari hai... But kab Tak paise bharne hai ye to kahi show nahi kar raha",
+      "event": "continued",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "3a27e910958654af",
+      "barrier": "kyc_mandate_autopay",
+      "text": "I have already created multiple time SIP order place but order not executed",
+      "event": "stopped",
+      "product": "Zerodha Coin",
+      "source": "playstore",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "cf409eeb73b176b7",
+      "barrier": "kyc_mandate_autopay",
+      "text": "when you complete almost 9 month, it says Autopay is not supported.",
+      "event": "stopped",
+      "product": "INDmoney",
+      "source": "playstore",
+      "journey_stage": "month_3_12"
+    },
+    {
+      "id": "2b498ece52c61cf0",
+      "barrier": "kyc_mandate_autopay",
+      "text": "bhai maine same procedure mai sip star Kiya tha but 5 bar sip cancel huwa",
+      "event": "stopped",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "178b8c606b534615",
+      "barrier": "support_slow",
+      "text": "My unit allocation is still pending even after 1 week",
+      "event": "setup_failed",
+      "product": "Groww",
+      "source": "playstore",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "8317013655ba15eb",
+      "barrier": "units_pending_money_debited",
+      "text": "They take about 5 to 7 days for each order to process! Till this time your money gets locked.",
+      "event": "stopped",
+      "product": "Zerodha Coin",
+      "source": "playstore",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "0de968a32a8b751b",
+      "barrier": "app_friction_bug",
+      "text": "when opt out from demat format even after that next month SIP again goes to demat",
+      "event": "stopped",
+      "product": "Groww",
+      "source": "playstore",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "6816ba7dda043729",
+      "barrier": "app_friction_bug",
+      "text": "when I tried to set up a sip on US market fails 3 times but in the sip section it's showing 3 sips active",
+      "event": "setup_failed",
+      "product": "INDmoney",
+      "source": "playstore",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "f7ac09c12d38bac5",
+      "barrier": "app_friction_bug",
+      "text": "payment temporary blocked show ho rhi h",
+      "event": "setup_failed",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "622651bda724fc3c",
+      "barrier": "app_friction_bug",
+      "text": "Maine paytm p Daily sip Start ki h ab kuch show h nahi ho raha kaise stop karu",
+      "event": "stopped",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "5323de576c4dae8d",
+      "barrier": "bank_linking_failure",
+      "text": "why you want to attech bank account when opened the interface.",
+      "event": "setup_failed",
+      "product": "Groww",
+      "source": "playstore",
+      "journey_stage": "pre_start"
+    },
+    {
+      "id": "9e14900ef590a471",
+      "barrier": "bank_linking_failure",
+      "text": "mu bank accounts not attach by grow app",
+      "event": "setup_failed",
+      "product": "Groww",
+      "source": "playstore",
+      "journey_stage": "pre_start"
+    },
+    {
+      "id": "19c2063503ab66b9",
+      "barrier": "bank_linking_failure",
+      "text": "I am not using upi, how can i verify my bank account?",
+      "event": "setup_failed",
+      "product": "Groww",
+      "source": "playstore",
+      "journey_stage": "pre_start"
+    },
+    {
+      "id": "1e57c26f205bb1d8",
+      "barrier": "bank_linking_failure",
+      "text": "during the bank account linking , even though I have paid the amount three times... the sign up procedure is not moving further.",
+      "event": "setup_failed",
+      "product": "Zerodha Coin",
+      "source": "playstore",
+      "journey_stage": "pre_start"
+    },
+    {
+      "id": "5daf3c1a5e38e569",
+      "barrier": "cashflow_mismatch",
+      "text": "2 time meda sip miss ho geya madam 😢😢😢 peisa nahi tha",
+      "event": "paused",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "f6268bd8389504a4",
+      "barrier": "cashflow_mismatch",
+      "text": "I did SIP and I missed it due to insufficient balance. So can I restart SIP",
+      "event": "stopped",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "a260706e5a3bffb7",
+      "barrier": "cashflow_mismatch",
+      "text": "Bakwas hai medum har mahine kon bharega itna shers me risk bi to hai market kaafi.",
+      "event": "stopped",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "d1ad3d01b491723d",
+      "barrier": "cashflow_mismatch",
+      "text": "kisi emergency ke wjh se mai nhi continue krr paa rha",
+      "event": "considering",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_3_12"
+    },
+    {
+      "id": "25b715be5d1f03d3",
+      "barrier": "external_holdings_tracking",
+      "text": "this app don't show how much units I holds and what is Avg nav for my invested amount",
+      "event": "continued",
+      "product": "INDmoney",
+      "source": "playstore",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "816d13dbb7e40741",
+      "barrier": "external_holdings_tracking",
+      "text": "the investment doesn’t reflect in Groww app even till date",
+      "event": "continued",
+      "product": "Groww",
+      "source": "appstore",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "ce69fe5f7cffbefd",
+      "barrier": "external_holdings_tracking",
+      "text": "Sir hum apne sip amounts kaha dekh skte hain application pe",
+      "event": "continued",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
+    },
+    {
       "id": "86fccb843d854a01",
       "barrier": "fund_choice_confusion",
       "text": "Please tell me in which plan should I sip for 3 years?",
@@ -234,42 +423,6 @@
       "product": "Groww",
       "source": "youtube",
       "journey_stage": "pre_start"
-    },
-    {
-      "id": "a260706e5a3bffb7",
-      "barrier": "market_fall_fear",
-      "text": "Bakwas hai medum har mahine kon bharega itna shers me risk bi to hai market kaafi.",
-      "event": "stopped",
-      "product": "Groww",
-      "source": "youtube",
-      "journey_stage": "month_0_3"
-    },
-    {
-      "id": "ee28a460683d5bc5",
-      "barrier": "market_fall_fear",
-      "text": "Now regretting why opened account in zeerodha it's better go for Groww or ET money",
-      "event": "stopped",
-      "product": "Zerodha Coin",
-      "source": "playstore",
-      "journey_stage": "month_3_12"
-    },
-    {
-      "id": "0896317ed23c688c",
-      "barrier": "market_fall_fear",
-      "text": "15 years to chhodiye 15 months bhi continuity mushkil hoti h",
-      "event": "considering",
-      "product": "Groww",
-      "source": "youtube",
-      "journey_stage": "month_3_12"
-    },
-    {
-      "id": "b4696155453b0745",
-      "barrier": "market_fall_fear",
-      "text": "today also your aap not giving the actual investment as well as not allowing me to put money for my SIP.",
-      "event": "stopped",
-      "product": "Zerodha Coin",
-      "source": "playstore",
-      "journey_stage": "unclear"
     },
     {
       "id": "df5c8244a1d80b78",
@@ -308,186 +461,6 @@
       "journey_stage": "pre_start"
     },
     {
-      "id": "e43f7cb2e9abcaa3",
-      "barrier": "other",
-      "text": "I don't know where my money is, whether I have got any index ETFs, and God knows how many approvals I have given.",
-      "event": "stopped",
-      "product": "INDmoney",
-      "source": "playstore",
-      "journey_stage": "month_0_3"
-    },
-    {
-      "id": "2b498ece52c61cf0",
-      "barrier": "other",
-      "text": "bhai maine same procedure mai sip star Kiya tha but 5 bar sip cancel huwa",
-      "event": "stopped",
-      "product": "Groww",
-      "source": "youtube",
-      "journey_stage": "month_0_3"
-    },
-    {
-      "id": "55b1bb643446533f",
-      "barrier": "other",
-      "text": "Sir meri request cancel ho gai hai",
-      "event": "stopped",
-      "product": "Groww",
-      "source": "youtube",
-      "journey_stage": "month_0_3"
-    },
-    {
-      "id": "9f3257ef66f0fa4d",
-      "barrier": "other",
-      "text": "Main kisi bhe mf mein sip invest kar reha hu tho blocked bata reha hai",
-      "event": "setup_failed",
-      "product": "Groww",
-      "source": "youtube",
-      "journey_stage": "month_0_3"
-    },
-    {
-      "id": "25b715be5d1f03d3",
-      "barrier": "external_holdings_tracking",
-      "text": "this app don't show how much units I holds and what is Avg nav for my invested amount",
-      "event": "continued",
-      "product": "INDmoney",
-      "source": "playstore",
-      "journey_stage": "month_0_3"
-    },
-    {
-      "id": "816d13dbb7e40741",
-      "barrier": "external_holdings_tracking",
-      "text": "the investment doesn’t reflect in Groww app even till date",
-      "event": "continued",
-      "product": "Groww",
-      "source": "appstore",
-      "journey_stage": "month_0_3"
-    },
-    {
-      "id": "ce69fe5f7cffbefd",
-      "barrier": "external_holdings_tracking",
-      "text": "Sir hum apne sip amounts kaha dekh skte hain application pe",
-      "event": "continued",
-      "product": "Groww",
-      "source": "youtube",
-      "journey_stage": "month_0_3"
-    },
-    {
-      "id": "927349ed7eaa0a0a",
-      "barrier": "external_holdings_tracking",
-      "text": "Maine sip start to Kari hai... But kab Tak paise bharne hai ye to kahi show nahi kar raha",
-      "event": "continued",
-      "product": "Groww",
-      "source": "youtube",
-      "journey_stage": "month_0_3"
-    },
-    {
-      "id": "02dc08e4689aee48",
-      "barrier": "withdrawal_not_credited",
-      "text": "Withdrawal money never credited.",
-      "event": "stopped",
-      "product": "Groww",
-      "source": "playstore",
-      "journey_stage": "month_0_3"
-    },
-    {
-      "id": "7d917069fe10903a",
-      "barrier": "withdrawal_not_credited",
-      "text": "bhai mene invest karke withdraw kiya aur app pe withdraw successful dikha rha he par bank pe paise nhi aa rhe",
-      "event": "stopped",
-      "product": "Groww",
-      "source": "youtube",
-      "journey_stage": "month_0_3"
-    },
-    {
-      "id": "37ce55bcc4887f30",
-      "barrier": "withdrawal_not_credited",
-      "text": "ek ko. Cancel kr diya to uska return paisa kab aayega",
-      "event": "stopped",
-      "product": "Groww",
-      "source": "youtube",
-      "journey_stage": "month_0_3"
-    },
-    {
-      "id": "07c7d466c0a919e4",
-      "barrier": "withdrawal_not_credited",
-      "text": "DIDN'T EVEN GIVE ME MY REFUND AFTER I CANCELLED AN ORDER",
-      "event": "stopped",
-      "product": "Zerodha Coin",
-      "source": "playstore",
-      "journey_stage": "month_3_12"
-    },
-    {
-      "id": "d2fb052af0190c43",
-      "barrier": "negative_returns_fear",
-      "text": "then i mind to deleted my account from this app.",
-      "event": "stopped",
-      "product": "Groww",
-      "source": "playstore",
-      "journey_stage": "month_0_3"
-    },
-    {
-      "id": "6cbad22982d0f21a",
-      "barrier": "negative_returns_fear",
-      "text": "my invested funds are daily going in negative. I can't under what to do.",
-      "event": "considering",
-      "product": "Zerodha Coin",
-      "source": "playstore",
-      "journey_stage": "month_0_3"
-    },
-    {
-      "id": "5cbd54f7673c83f7",
-      "barrier": "negative_returns_fear",
-      "text": "I don’t know if I should sell everything",
-      "event": "considering",
-      "product": "Groww",
-      "source": "youtube",
-      "journey_stage": "month_0_3"
-    },
-    {
-      "id": "91a894b4a86291bd",
-      "barrier": "negative_returns_fear",
-      "text": "Ma’am jo paise monthly 1000 cut hogye vo save h ya nhi ya usmai bhi market ke according minus hoga ?",
-      "event": "considering",
-      "product": "Groww",
-      "source": "youtube",
-      "journey_stage": "month_0_3"
-    },
-    {
-      "id": "178b8c606b534615",
-      "barrier": "units_pending_money_debited",
-      "text": "My unit allocation is still pending even after 1 week",
-      "event": "setup_failed",
-      "product": "Groww",
-      "source": "playstore",
-      "journey_stage": "month_0_3"
-    },
-    {
-      "id": "8317013655ba15eb",
-      "barrier": "units_pending_money_debited",
-      "text": "They take about 5 to 7 days for each order to process! Till this time your money gets locked.",
-      "event": "stopped",
-      "product": "Zerodha Coin",
-      "source": "playstore",
-      "journey_stage": "month_0_3"
-    },
-    {
-      "id": "d54f9f62e1d1f5b1",
-      "barrier": "units_pending_money_debited",
-      "text": "My SIPs scheduled for 1st March, are still not alloted, it's been 4 days",
-      "event": "stopped",
-      "product": "Zerodha Coin",
-      "source": "playstore",
-      "journey_stage": "month_0_3"
-    },
-    {
-      "id": "0e9a1cd2d9ed30a7",
-      "barrier": "units_pending_money_debited",
-      "text": "it was debited from my account but it failed saying kyc is not valid and there's no option for rekyc",
-      "event": "stopped",
-      "product": "INDmoney",
-      "source": "playstore",
-      "journey_stage": "month_0_3"
-    },
-    {
       "id": "196250545e5c82f4",
       "barrier": "knowledge_gap",
       "text": "Finally I start to invest mutual fund with Groww direct fund",
@@ -524,40 +497,67 @@
       "journey_stage": "month_0_3"
     },
     {
-      "id": "5daf3c1a5e38e569",
-      "barrier": "cashflow_mismatch",
-      "text": "2 time meda sip miss ho geya madam 😢😢😢 peisa nahi tha",
-      "event": "paused",
-      "product": "Groww",
-      "source": "youtube",
-      "journey_stage": "month_0_3"
-    },
-    {
-      "id": "f6268bd8389504a4",
-      "barrier": "cashflow_mismatch",
-      "text": "I did SIP and I missed it due to insufficient balance. So can I restart SIP",
+      "id": "0e9a1cd2d9ed30a7",
+      "barrier": "kyc_mandate_autopay",
+      "text": "it was debited from my account but it failed saying kyc is not valid and there's no option for rekyc",
       "event": "stopped",
-      "product": "Groww",
-      "source": "youtube",
+      "product": "INDmoney",
+      "source": "playstore",
       "journey_stage": "month_0_3"
     },
     {
-      "id": "a260706e5a3bffb7",
-      "barrier": "cashflow_mismatch",
-      "text": "Bakwas hai medum har mahine kon bharega itna shers me risk bi to hai market kaafi.",
+      "id": "ee28a460683d5bc5",
+      "barrier": "market_fall_fear",
+      "text": "Now regretting why opened account in zeerodha it's better go for Groww or ET money",
       "event": "stopped",
-      "product": "Groww",
-      "source": "youtube",
-      "journey_stage": "month_0_3"
+      "product": "Zerodha Coin",
+      "source": "playstore",
+      "journey_stage": "month_3_12"
     },
     {
-      "id": "d1ad3d01b491723d",
-      "barrier": "cashflow_mismatch",
-      "text": "kisi emergency ke wjh se mai nhi continue krr paa rha",
+      "id": "0896317ed23c688c",
+      "barrier": "market_fall_fear",
+      "text": "15 years to chhodiye 15 months bhi continuity mushkil hoti h",
       "event": "considering",
       "product": "Groww",
       "source": "youtube",
       "journey_stage": "month_3_12"
+    },
+    {
+      "id": "b4696155453b0745",
+      "barrier": "market_fall_fear",
+      "text": "today also your aap not giving the actual investment as well as not allowing me to put money for my SIP.",
+      "event": "stopped",
+      "product": "Zerodha Coin",
+      "source": "playstore",
+      "journey_stage": "unclear"
+    },
+    {
+      "id": "d2fb052af0190c43",
+      "barrier": "negative_returns_fear",
+      "text": "then i mind to deleted my account from this app.",
+      "event": "stopped",
+      "product": "Groww",
+      "source": "playstore",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "6cbad22982d0f21a",
+      "barrier": "negative_returns_fear",
+      "text": "my invested funds are daily going in negative. I can't under what to do.",
+      "event": "considering",
+      "product": "Zerodha Coin",
+      "source": "playstore",
+      "journey_stage": "month_0_3"
+    },
+    {
+      "id": "5cbd54f7673c83f7",
+      "barrier": "negative_returns_fear",
+      "text": "I don’t know if I should sell everything",
+      "event": "considering",
+      "product": "Groww",
+      "source": "youtube",
+      "journey_stage": "month_0_3"
     }
   ]
 }

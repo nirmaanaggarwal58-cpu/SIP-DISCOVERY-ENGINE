@@ -17,6 +17,7 @@ Constraints for any later solution: **no fund/stock recommendations**, **no fear
 | Extract evidence (event/quote/reason/barriers) | `src/extract.py` | **done**, 2026-11-04, `gemini-3.1-flash-lite-preview` |
 | Evaluate vs hand labels | `src/evaluate.py` | **done**, 2026-11-05, n=48 blind |
 | Synthesize themes / insights | `src/synthesize.py` | **done**, 2026-11-05 |
+| Evidence log + H1–H5 validation | `src/evidence_log.py`, `src/synthesize.py` | **done**, 2026-11-07 |
 
 ## Data on disk
 
@@ -32,7 +33,8 @@ data/labeled/extracted.jsonl 2,669   <- event/quote/reason/barrier_tags
 data/labeled/llm_extract.jsonl 2669  <- extraction checkpoint (reusable)
 ```
 
-`outputs/run_log.json` = 5 collect + 3 clean + 1 extract rows.
+`outputs/run_log.json` = 5 collect + 3 clean + 1 extract + 1 synthesize + 1 evaluate
++ evidence-log renders.
 
 ## Extraction results (2026-11-04)
 
@@ -109,20 +111,12 @@ supports.
 
 ## Next step (exact)
 
-Extraction, synthesis and evaluation are done — do not rerun them unless the
-prompt/barrier list changes (that invalidates the LLM cache and re-bills quota).
+Pipeline, explorer, evidence log and H1–H5 validation are done — do not rerun
+LLM stages unless the prompt/model changes (that invalidates the cache and
+re-bills quota). The hypothesis section is deterministic regex mining, not an
+LLM call, and is rendered by `render_hypotheses()` in `src/synthesize.py`.
 
-```powershell
-cd "C:\Users\Nirmaan aggarwal\discovery-engine"
-.\.venv\Scripts\Activate.ps1
-```
-
-1. `app/explorer.py`: Streamlit explorer over `data/labeled/extracted.jsonl` —
-   filter by product / journey_stage / barrier_tags / event; show verbatim
-   quotes with source. Read-only, no LLM calls.
-2. `outputs/evidence_log.md`: auditable chain (raw → funnel → extraction →
-   eval metrics → themes) generated from `outputs/run_log.json` +
-   `eval/metrics.json`.
+Remaining: commit/push and deploy per `DEPLOY.md`.
 
 ## Known issues / gotchas
 
